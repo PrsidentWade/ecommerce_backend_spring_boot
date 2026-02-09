@@ -9,8 +9,8 @@ import org.president.ecommerce.Entity.Product;
 @Mapper(componentModel = "spring")
 public interface ProductMapper {
     @Mapping(source = "category.id", target = "categoryId")
-    @Mapping(source = "fournisseur.id", target = "fournisseurId")
     @Mapping(source = "category.name", target = "categoryName")
+    @Mapping(source = "fournisseur.id", target = "fournisseurId")
     ProductDTO toDto(Product product);
 
     @Mapping(source = "categoryId", target = "category.id")

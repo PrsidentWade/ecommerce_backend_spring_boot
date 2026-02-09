@@ -1,5 +1,6 @@
 package org.president.ecommerce.Controller;
 
+import io.swagger.v3.oas.annotations.security.SecurityRequirement;
 import lombok.RequiredArgsConstructor;
 import org.president.ecommerce.DTO.Request.CategoryRequest;
 import org.president.ecommerce.DTO.Response.CategoryDTO;
@@ -14,7 +15,7 @@ import java.util.List;
 public class CategoryController {
     private final CategoryService categoryService;
 
-    @GetMapping()
+    @GetMapping("/all")
     public List<CategoryDTO> getAll(){
       return categoryService.getAll();
     }

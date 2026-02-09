@@ -1,5 +1,6 @@
 package org.president.ecommerce.Controller;
 
+import io.swagger.v3.oas.annotations.security.SecurityRequirement;
 import lombok.RequiredArgsConstructor;
 import org.president.ecommerce.DTO.Request.FournisseurRequest;
 import org.president.ecommerce.DTO.Response.FournisseurDTO;
@@ -11,6 +12,7 @@ import java.util.List;
 @RestController
 @RequestMapping("Api/Founisseur")
 @RequiredArgsConstructor
+@SecurityRequirement(name = "bearerAuth")
 public class FournisseurController {
     private final FournisseurService fournisseurService;
     @GetMapping

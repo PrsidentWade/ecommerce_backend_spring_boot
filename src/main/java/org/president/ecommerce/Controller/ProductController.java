@@ -1,5 +1,6 @@
 package org.president.ecommerce.Controller;
 
+import io.swagger.v3.oas.annotations.security.SecurityRequirement;
 import lombok.RequiredArgsConstructor;
 import org.president.ecommerce.DTO.Request.ProductRequest;
 import org.president.ecommerce.DTO.Response.ProductDTO;
@@ -11,6 +12,7 @@ import java.util.List;
 @RestController
 @RequestMapping("Api/product")
 @RequiredArgsConstructor
+@SecurityRequirement(name = "bearerAuth")
 public class ProductController {
     private final ProductService productService;
 
